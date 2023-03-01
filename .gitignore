@@ -1,0 +1,8 @@
+logs/
+AGENTS.md
+*.log
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
