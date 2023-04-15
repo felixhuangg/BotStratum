@@ -1,0 +1,18 @@
+[project]
+name = "aurorasignal"
+version = "0.1.0"
+description = "CLI toolkit for mocking evening market signal logs."
+readme = "README.md"
+authors = [{name = "Personal Bot", email = "aogxbbich54428@outlook.com"}]
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.3",
+    "click>=8.1",
+]
+
+[project.scripts]
+aurora = "src.cli:main"
+
+[build-system]
+requires = ["setuptools>=67.0.0"]
+build-backend = "setuptools.build_meta"
