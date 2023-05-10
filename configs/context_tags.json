@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "created_by": "personal bot research",
+    "version": "0.1.0",
+    "notes": "Used to control tag flavors when experimenting."
+  },
+  "themes": [
+    "aurora-bias",
+    "signal-echo",
+    "pulse-guard",
+    "midnight-bid",
+    "stasis-wave"
+  ],
+  "sources": ["idle-watch", "chart-batch", "pulsar-api"]
+}
